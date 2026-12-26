@@ -66,3 +66,92 @@ h2,strong,section>h2,.prose h2{font-size:27px}
 section{margin-top:36px}
 .content{padding-bottom:50px}
 }
+/* Vitrine */
+.home{background:radial-gradient(ellipse at 80% 90%,#245f49,transparent 57%),#0a3026;padding:44px 0 55px}
+.home .wrap{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:6%}
+.home h1,.home p{max-width:none}
+.home h1{font-size:clamp(40px,4.05vw,62px);line-height:1.05}
+.home p{font-size:17px;line-height:1.55}
+.showcase{padding:15px 20px 19px;background:#f8faf7;border-radius:24px;box-shadow:0 18px 40px #031b1752;min-width:0}
+.feature{display:block;text-decoration:none;color:#103c30}
+.feature img,.picks img,.photo img,.guide img{object-fit:contain;mix-blend-mode:multiply}
+.feature img{width:100%;height:clamp(200px,18vw,260px);display:block}
+.feature b{display:flex;align-items:center;gap:12px;justify-content:space-between;font-size:17px;padding:12px 0;line-height:1.24}
+.feature i{font-size:13px;white-space:nowrap;color:#166745;font-style:normal}
+.picks{display:flex;justify-content:space-between;gap:8px}
+.picks button{display:flex;justify-content:center;background:white;border:1px solid #d1ded7;border-radius:10px;width:19%;padding:5px}
+.picks img{width:100%;height:50px}
+.picks button[aria-pressed=true]{border:2px solid #16835a;background:#e7f5ed}
+#produtos{margin:0}
+button{cursor:pointer}
+.shelfTitle,.filters{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.shelfTitle{justify-content:space-between;margin-bottom:18px}
+.shelfTitle h2{font-size:40px;margin:0}
+.shelfTitle a,.more{font-weight:650;color:#146442}
+.filters button{display:block;font-size:15px;font-weight:600;background:white;color:#134133;border-radius:28px;padding:12px 19px;border:1px solid #d6ded7}
+.filters button[aria-pressed=true],.filters button:hover{background:#114d38;color:#fff}
+aside{font-size:14px;background:none;padding:0;color:#465e54;margin:16px 0 23px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+article{padding:0;display:flex;flex-direction:column;overflow:hidden;position:relative;scroll-margin-top:20px}
+article:target{outline:3px solid #12764f}
+article .photo{display:grid;place-items:center;background:white;position:relative;width:100%;padding:20px;border-radius:0;border-bottom:1px solid #e9eeea}
+.photo img{margin:0;height:225px;transition:transform .25s ease}
+.photo:hover img{transform:scale(1.045)}
+.photo i{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:35px;height:35px;background:#eff5f0;color:#194134;border-radius:50%;font:24px system-ui}
+.copy{padding:21px 23px 24px;display:flex;flex:1;flex-direction:column}
+.copy h2{font:650 21px/1.26 system-ui;letter-spacing:-.035em;text-wrap:pretty;margin:9px 0}
+.copy p{margin:0 0 14px;color:#3b5149;font-size:16px}
+.copy small{font-size:11px}
+.copy .lead{color:#1d4235;font-weight:500}
+.info,.more{display:inline-flex;align-items:center;gap:7px;background:none;padding:0;color:#146442;font-size:15px;min-height:44px;align-self:start}
+.info span{font-size:17px}
+.copy .info{margin-top:auto}
+.copy .more{display:none}
+#produtos .full{display:none}
+.price{font-size:13px;line-height:1.45;padding:13px;border-radius:10px;background:#edf7ef}
+.price b{font-size:20px}
+.buy{text-align:center;padding:15px 10px;font-size:15px;text-decoration:none;line-height:1.35}
+.buy:hover{background:#0b4730}
+article .buy{margin-top:10px}
+.guide img{width:104px;height:95px}
+dialog{border:0;border-radius:20px;color:#10382d;width:min(90vw,860px);padding:0;max-height:89dvh}
+dialog::backdrop{background:#061e19be}
+dialog form{position:sticky;z-index:2;top:9px;height:0;float:right;margin-right:10px}
+dialog form button{display:block;border-radius:50%;padding:0;width:44px;height:44px;font-size:26px}
+dialog article{border:0;display:grid;grid-template-columns:44% 56%;align-items:center}
+dialog .copy{padding:52px 28px 28px 18px}
+dialog .photo{pointer-events:none;border:0}
+dialog .photo img{height:340px}
+dialog .info,dialog i{display:none}
+dialog .copy .more{display:inline-flex}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:990px){
+.trio{grid-template-columns:repeat(2,minmax(0,1fr))}
+.home .wrap{grid-template-columns:1fr 1fr;gap:4%}
+.home p{font-size:15px}
+}
+@media(max-width:740px){
+.home{padding:25px 0 32px}
+.home .wrap{display:flex;flex-direction:column;gap:19px}
+.home h1{font-size:clamp(30px,7.9vw,40px);margin:9px 0}
+.home p{margin:12px 0 0;line-height:1.42}
+.showcase{width:100%;padding:12px 15px;border-radius:16px}
+.feature img{height:160px}
+.feature b{font-size:15px}
+.picks img{height:36px}
+.content{padding-top:28px}
+.shelfTitle h2{font-size:28px}
+.shelfTitle a{font-size:14px}
+.filters{gap:7px}
+.filters button{padding:11px 13px;font-size:14px}
+.guide{grid-template-columns:75px 1fr;align-items:center}
+.guide img{width:73px;height:84px;grid-row:span 2}
+.guide strong{font-size:22px}
+.guide small{width:auto}
+.trio{grid-template-columns:minmax(0,1fr)}
+dialog article{display:flex}
+dialog .photo img{height:210px}
+dialog .copy{padding:8px 20px 25px;width:100%}
+.photo img{height:210px}
+}
+.logo img{mix-blend-mode:screen}dialog aside{margin:8px 0 0;font-size:12px}dialog .price{margin:8px 0}dialog .copy .lead{font-weight:700}.copy .info:hover,.copy .more:hover{text-decoration:underline}.copy .price{margin-bottom:0}.guide img{border-radius:12px}
