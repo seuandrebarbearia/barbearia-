@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f2;color:#102e25;font:17px/1.6 system-ui,sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+a{color:inherit;text-underline-offset:4px}
+.row,nav,.guide{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header,footer{background:#071f19;color:#f2f6f3}
+header{border-bottom:1px solid #ffffff26}
+.logo{display:flex;padding:7px 0}
+.logo img{object-fit:contain}
+nav a,footer a,section h2 a,small a{text-decoration:none}
+nav,footer{font-size:15px;font-weight:600}
+nav a:hover,footer a:hover,em,.hero small{color:#a7dfba}
+button{display:none}
+.hero{background:#10382d;color:white;padding:56px 0}
+.home{background:linear-gradient(90deg,#0b3025 36%,#0b3025ed 48%,#0b302500 78%),url(/foto-fundo.jpg) right 30% / 56% auto no-repeat,#0b3025;padding:clamp(48px,6vw,96px) 0 120px}
+h1,h2,strong{font:normal 32px/1.12 Georgia,serif;letter-spacing:-.035em;margin:16px 0;text-wrap:balance}
+h1{font-size:clamp(38px,4.65vw,69px);max-width:930px}
+.home h1{max-width:62%}
+.hero p{max-width:790px;color:#dfebe5;margin:24px 0 0;font-size:18px}
+.home p{max-width:min(54%,600px)}
+small{font:bold 12px/1.5 system-ui;letter-spacing:.11em;text-transform:uppercase;color:#186044}
+.content{padding:48px 0 90px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cats a,article{background:white;border:1px solid #d6dfd9;border-radius:16px;padding:30px;overflow-wrap:anywhere}
+.cats a{text-decoration:none;color:#466258;font-size:16px}
+.cats h2{color:#102e25;margin:18px 0 6px}
+span{float:right;color:#146b49;font-size:26px}
+.cats span{border-radius:50%;background:#e3f2e8;width:44px;text-align:center}
+.cats a:hover,.guide:hover{background:#e6f3ea}
+.home+div>.cats{margin-top:-108px}
+section,.pair:not(:empty),.prose,#empty{margin-bottom:48px}
+section{margin-top:56px}
+section>h2,.prose h2{font-size:38px}
+.guide{padding:23px 0;border-top:1px solid #c2d0ca;text-decoration:none;font-size:22px}
+.guide small{width:190px}
+strong{flex:1;font-size:28px;margin:0}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+article img{display:block;width:100%;height:240px;object-fit:contain;margin-bottom:20px}
+.prose{max-width:760px;font-size:19px}
+aside,.price{padding:16px;background:#dfeedf;margin:16px 0;font-size:15px}
+.buy,button{background:#146442;color:white;border:0;padding:14px 20px;border-radius:10px;text-decoration:none;font:bold 16px system-ui}
+.buy{display:inline-block}
+footer{padding:26px 0}
+[hidden]{display:none!important}
+@media(max-width:940px){
+button{display:block}
+header .row,footer .row{flex-wrap:wrap;gap:8px}
+nav{display:none;width:100%}
+button[aria-expanded=true]+nav{display:grid;gap:0;padding-bottom:16px}
+nav a,footer a{padding:12px 0}
+.home{background-size:cover,cover;background-position:center;background-image:linear-gradient(90deg,#072d24fa,#072d24b8),url(/foto-fundo.jpg)}
+.home h1,.home p{max-width:680px}
+.grid{gap:12px}
+article,.cats a{padding:20px}
+}
+@media(max-width:740px){
+.grid{grid-template-columns:1fr}
+.hero{padding:36px 0}
+.home{padding-bottom:100px;background:linear-gradient(0deg,#092e24 0%,#092e24ec 60%,#092e2444),url(/foto-fundo.jpg) top 26% right / cover}
+.hero p{font-size:16px}
+.logo img{width:82px;height:60px}
+.guide,footer .row{display:grid;gap:10px}
+.guide span{display:none}
+.cats h2{font-size:27px;margin:6px 0}
+h2,strong,section>h2,.prose h2{font-size:27px}
+section{margin-top:36px}
+.content{padding-bottom:50px}
+}
