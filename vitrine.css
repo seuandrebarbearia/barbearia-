@@ -1,4 +1,27 @@
 *{box-sizing:border-box}
+.profile.hero{padding:clamp(26px,3vw,42px) 0}
+.profile .wrap{display:grid;grid-template-columns:1fr min(30vw,334px);align-items:center;gap:5%}
+.profile .portrait{width:100%;height:auto;border-radius:50% 50% 14px 14px;box-shadow:0 0 0 1px #ffffff40}
+.profile h1{font-size:clamp(36px,4.1vw,58px);line-height:1.07}
+.profile .intro p{margin:15px 0;max-width:640px}
+.bio{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap;font-size:15px;font-weight:600}
+.bio a:first-child{background:#bde9cd;padding:9px 16px;color:#10382d;border-radius:24px;text-decoration:none}
+.profile+.content{padding-top:28px}
+.signature{display:inline-flex;gap:13px;align-items:center;margin-top:20px;text-decoration:none;font:22px Georgia,serif}
+.signature img{border-radius:50%;border:1px solid #bedfce}
+.signature small{display:block;font-size:10px;margin-top:4px}
+.signature:hover span{text-decoration:underline}
+.barber-tip{background:#e2efe6;border-left:4px solid #247457;padding:22px 26px;border-radius:0 14px 14px 0}
+.barber-tip h2{margin:0}
+.barber-tip p{margin:10px 0 0}
+@media(max-width:700px){
+ .profile .wrap{display:block;position:relative}
+ .profile .portrait{position:absolute;top:0;right:0;width:68px;border-radius:50%}
+ .profile .intro>small{display:flex;align-items:center;min-height:68px;max-width:calc(100% - 82px);flex-wrap:wrap}
+ .profile h1{font-size:clamp(31px,8.6vw,40px)}
+ .bio{font-size:14px;gap:10px 14px}
+ .bio a:first-child{padding:9px 12px}
+}
 body{margin:0;background:#f5f6f2;color:#102e25;font:17px/1.6 system-ui,sans-serif}
 .wrap{width:min(1160px,90%);margin:auto}
 a{color:inherit;text-underline-offset:4px}
