@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Seu André | Retorno do Mercado Livre</title>
+<style>
+body{max-width:32rem;margin:12vh auto;padding:1.5rem;background:#171717;color:white;font:18px/1.5 system-ui}
+button{font:inherit;background:#f2c275;border:0;padding:.7rem 1rem;border-radius:.5rem;cursor:pointer}
+</style>
+<main>
+<h1>Seu André</h1>
+<p id="msg" role="status">Inicie a conexão pelo painel privado do catálogo.</p>
+<button hidden>Copiar retorno</button>
+</main>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  history.replaceState(null, '', location.pathname);
+  const msg = document.querySelector('#msg');
+  const button = document.querySelector('button');
+  const code = params.get('code'), state = params.get('state');
+  if (params.has('error') || !code || !state) {
+    if (params.size) msg.textContent = 'Autorização incompleta. Reinicie a conexão.';
+    return;
+  }
+  msg.textContent = 'Retorno recebido. Cole apenas no assistente local do catálogo que iniciou a conexão. Nunca envie o código por mensagem.';
+  button.hidden = false;
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify({code,state}));
+      msg.textContent = 'Copiado. Cole no assistente local e feche esta aba.';
+    } catch {
+      msg.textContent = 'O navegador bloqueou a cópia. Permita a cópia e tente novamente.';
+    }
+  };
+})();
+</script>
+</html>
